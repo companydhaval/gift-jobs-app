@@ -1,0 +1,18 @@
+{
+  "_help": "Add private-sector (or any) jobs here by hand, e.g. openings a GIFT City company emails you. Copy the _template block into the jobs list and fill it in. Give at least one way to apply: applyUrl, companyWebsite or hrEmail. Dates are YYYY-MM-DD. Jobs disappear automatically after lastDate (or 30 days if there is no lastDate).",
+  "_template": {
+    "title": "Fund Accountant",
+    "organization": "Company name",
+    "sector": "private",
+    "location": "GIFT City, Gandhinagar",
+    "giftCity": true,
+    "lastDate": "2027-01-31",
+    "applyUrl": "https://company.com/careers/fund-accountant",
+    "companyWebsite": "https://company.com",
+    "hrEmail": "careers@company.com",
+    "salary": "₹6–9 LPA",
+    "experience": "2–4 years",
+    "summary": "Short description of the role and requirements."
+  },
+  "jobs": []
+}

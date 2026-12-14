@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GIFT Jobs Hub</string>
+    <string name="notif_channel_name">New job alerts</string>
+    <string name="notif_channel_desc">Daily alerts when new private or government jobs are added</string>
+</resources>

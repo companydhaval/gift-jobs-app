@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Briefcase with a check mark: generic job symbol, no government emblem. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- handle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M45,44 V38 A4,4 0 0 1 49,34 H59 A4,4 0 0 1 63,38 V44 H58.5 V38.5 H49.5 V44 Z" />
+    <!-- body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M32,44 H76 A5,5 0 0 1 81,49 V73 A5,5 0 0 1 76,78 H32 A5,5 0 0 1 27,73 V49 A5,5 0 0 1 32,44 Z" />
+    <!-- check mark -->
+    <path
+        android:strokeColor="#0B4FD8"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000"
+        android:pathData="M44,61 L51,68 L65,54" />
+</vector>

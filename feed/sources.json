@@ -1,0 +1,85 @@
+{
+  "_help": "Websites checked every day. type: rss = RSS feed, links = careers/recruitment page with links, table = page listing openings in a table. sector: govt or private. Set enabled to false to pause a source. Add your own by copying a block.",
+  "sources": [
+    {
+      "name": "UPSC – Recruitment advertisements",
+      "type": "rss",
+      "url": "https://www.upsc.gov.in/rss-feed/",
+      "sector": "govt",
+      "organization": "Union Public Service Commission (UPSC)",
+      "website": "https://upsc.gov.in",
+      "filter": false
+    },
+    {
+      "name": "UPSC – Advertisements page",
+      "type": "links",
+      "url": "https://www.upsc.gov.in/advertisements/",
+      "sector": "govt",
+      "organization": "Union Public Service Commission (UPSC)",
+      "website": "https://upsc.gov.in"
+    },
+    {
+      "name": "IFSCA – Careers",
+      "type": "links",
+      "url": "https://ifsca.gov.in/Career",
+      "sector": "govt",
+      "organization": "International Financial Services Centres Authority (IFSCA)",
+      "website": "https://ifsca.gov.in",
+      "location": "GIFT City, Gandhinagar",
+      "giftCity": true
+    },
+    {
+      "name": "GIFT City Company – Current openings",
+      "type": "table",
+      "url": "https://accreditation.giftgujarat.in/current-openings.aspx",
+      "sector": "govt",
+      "organization": "GIFT City Company Ltd (Govt. of Gujarat undertaking)",
+      "website": "https://www.giftgujarat.in",
+      "location": "GIFT City, Gandhinagar",
+      "giftCity": true
+    },
+    {
+      "name": "RBI – Opportunities",
+      "type": "links",
+      "url": "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx",
+      "sector": "govt",
+      "organization": "Reserve Bank of India",
+      "website": "https://opportunities.rbi.org.in"
+    },
+    {
+      "name": "STPI – Careers",
+      "type": "links",
+      "url": "https://www.stpi.in/careers",
+      "sector": "govt",
+      "organization": "Software Technology Parks of India (STPI)",
+      "website": "https://www.stpi.in"
+    },
+    {
+      "name": "GPSC – Gujarat Public Service Commission",
+      "type": "links",
+      "url": "https://gpsc.gujarat.gov.in/",
+      "sector": "govt",
+      "organization": "Gujarat Public Service Commission",
+      "website": "https://gpsc.gujarat.gov.in",
+      "location": "Gujarat"
+    },
+    {
+      "name": "GSSSB – Gujarat Subordinate Service Selection Board",
+      "type": "links",
+      "url": "https://gsssb.gujarat.gov.in/",
+      "sector": "govt",
+      "organization": "Gujarat Subordinate Service Selection Board",
+      "website": "https://gsssb.gujarat.gov.in",
+      "location": "Gujarat"
+    },
+    {
+      "name": "OJAS Gujarat",
+      "type": "links",
+      "url": "https://ojas.gujarat.gov.in/",
+      "sector": "govt",
+      "organization": "Govt. of Gujarat (OJAS)",
+      "website": "https://ojas.gujarat.gov.in",
+      "location": "Gujarat"
+    }
+  ]
+}
