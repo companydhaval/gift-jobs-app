@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>GIFT Jobs Hub – GIFT City & Government Jobs</title>
+<meta name="description" content="Free app for GIFT City jobs and government recruitment notices, updated daily. Private and Govt sections, apply links, HR emails and job alerts.">
+<meta name="theme-color" content="#0B4FD8">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<style>
+:root{--brand:#0B4FD8;--brand-soft:#DCE6FF;--bg:#F5F7FC;--card:#fff;--text:#161B26;--muted:#5D6678;--line:#E3E7F0;--govt:#0E7C47;--gift:#B26A00;--urgent:#C62828;--radius:16px}
+@media (prefers-color-scheme:dark){:root{--brand:#8FB0FF;--brand-soft:#1E2B4D;--bg:#0E121A;--card:#171C27;--text:#E8ECF4;--muted:#9AA3B5;--line:#273042}}
+*{box-sizing:border-box}html,body{margin:0}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);-webkit-tap-highlight-color:transparent}
+header{position:sticky;top:0;z-index:5;background:var(--bg);padding:calc(10px + env(safe-area-inset-top)) 16px 8px;border-bottom:1px solid var(--line)}
+.top{display:flex;align-items:center;gap:10px}
+.logo{width:36px;height:36px;border-radius:10px;flex:none}
+h1{font-size:1.15rem;margin:0;line-height:1.2}.sub{font-size:.78rem;color:var(--muted)}
+.iconbtn{margin-left:auto;background:none;border:0;color:var(--text);font-size:1.3rem;padding:6px 8px;border-radius:10px;cursor:pointer}
+main{padding:12px 16px calc(90px + env(safe-area-inset-bottom));max-width:760px;margin:0 auto}
+.search{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:14px;font-size:1rem;background:var(--card);color:var(--text)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:10px 0 4px;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;border:1px solid var(--line);background:var(--card);color:var(--text);padding:7px 12px;border-radius:999px;font-size:.85rem;cursor:pointer;text-decoration:none;white-space:nowrap}
+.chip.on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand);font-weight:600}
+.label{font-size:.78rem;color:var(--muted);margin-top:10px;font-weight:600}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:14px 14px 12px;margin-top:10px;display:flex;gap:6px;cursor:pointer}
+.card .body{flex:1;min-width:0}
+.title{font-weight:650;font-size:1rem;line-height:1.3;margin:4px 0 2px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.org{color:var(--muted);font-size:.9rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{color:var(--muted);font-size:.8rem;margin-top:6px}.meta.urgent{color:var(--urgent);font-weight:600}
+.tag{display:inline-block;font-size:.68rem;font-weight:700;padding:2px 7px;border-radius:6px;margin-right:4px}
+.t-new{background:var(--brand-soft);color:var(--brand)}.t-gift{background:#B26A001f;color:var(--gift)}.t-govt{background:#0E7C471f;color:var(--govt)}
+.save{background:none;border:0;font-size:1.3rem;cursor:pointer;align-self:flex-start;color:var(--brand);padding:2px 4px}
+.notice{background:#C628281a;color:var(--urgent);padding:12px;border-radius:12px;margin-top:10px;font-size:.9rem}
+.empty{color:var(--muted);text-align:center;padding:40px 16px}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:var(--card);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom);z-index:6}
+nav button{flex:1;background:none;border:0;padding:10px 0 9px;color:var(--muted);font-size:.72rem;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px}
+nav button span{font-size:1.25rem}nav button.on{color:var(--brand);font-weight:700}
+.sheet-bg{position:fixed;inset:0;background:#0007;z-index:10;display:none;align-items:flex-end;justify-content:center}
+.sheet-bg.show{display:flex}
+.sheet{background:var(--card);width:100%;max-width:760px;max-height:92vh;overflow:auto;border-radius:22px 22px 0 0;padding:18px 20px calc(24px + env(safe-area-inset-bottom))}
+.grab{width:40px;height:4px;border-radius:4px;background:var(--line);margin:0 auto 12px}
+.sheet h2{font-size:1.3rem;margin:8px 0 4px}
+.info{background:var(--bg);border-radius:12px;padding:10px 12px;margin:12px 0;font-size:.92rem}
+.info div{display:flex;padding:3px 0}.info b{width:100px;flex:none;color:var(--muted);font-weight:500}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;padding:13px;border-radius:14px;font-size:1rem;font-weight:600;text-decoration:none;margin-top:8px;cursor:pointer;border:1px solid var(--brand)}
+.btn.primary{background:var(--brand);color:#fff}.btn.outline{background:none;color:var(--brand)}
+.row{display:flex;gap:8px;margin-top:8px}.row .btn{border-color:var(--line);color:var(--text)}
+.small{font-size:.8rem;color:var(--muted);line-height:1.5}
+.src{color:var(--brand);font-size:.85rem;display:block;margin:14px 0 6px;word-break:break-word}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px;margin-top:12px}
+.panel h3{margin:0 0 6px;font-size:1.05rem}
+.switch{display:flex;align-items:center;justify-content:space-between;padding:9px 0;border-top:1px solid var(--line);font-size:.95rem}
+.switch input{width:22px;height:22px;accent-color:var(--brand)}
+.qr{display:block;margin:12px auto;width:210px;height:210px;background:#fff;padding:8px;border-radius:12px}
+.install{display:none;background:var(--brand);color:#fff;border-radius:14px;padding:12px 14px;margin-top:10px;font-size:.9rem;align-items:center;gap:10px}
+.install.show{display:flex}.install button{margin-left:auto;background:#fff;color:var(--brand);border:0;border-radius:10px;padding:8px 12px;font-weight:700;cursor:pointer}
+.modal p{line-height:1.5}
+</style>
+</head>
+<body>
+<header>
+  <div class="top">
+    <img class="logo" src="icon-192.png" alt="">
+    <div><h1>GIFT Jobs Hub</h1><div class="sub" id="subtitle">Private sector jobs</div></div>
+    <button class="iconbtn" id="refresh" title="Refresh" aria-label="Refresh">⟳</button>
+  </div>
+</header>
+
+<main id="main"></main>
+
+<nav>
+  <button data-tab="private" class="on"><span>🏢</span>Private</button>
+  <button data-tab="govt"><span>🏛️</span>Govt</button>
+  <button data-tab="saved"><span>🔖</span>Saved</button>
+  <button data-tab="more"><span>☰</span>More</button>
+</nav>
+
+<div class="sheet-bg" id="sheetBg"><div class="sheet" id="sheet"></div></div>
+
+<script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js"></script>
+<script>
+// ---------------- settings ----------------
+const FEED_URL = "https://raw.githubusercontent.com/companydhaval/gift-jobs-app/main/feed/jobs.json";
+const CONTACT_EMAIL = "companydhaval@gmail.com";
+const UPI_ID = "dhavalchavda2110@okicici", UPI_NAME = "Dhaval Chavda";
+const DONATIONS_ENABLED = false;   // set to true to show the UPI donation section
+const APK_URL = "https://github.com/companydhaval/gift-jobs-app/releases/latest/download/GIFT-Jobs-Hub.apk";
+
+const GOVT_PORTALS = [["UPSC","https://upsc.gov.in"],["SSC","https://ssc.gov.in"],["IBPS (Banks)","https://www.ibps.in"],["Railways (RRB)","https://www.rrbapply.gov.in"],["RBI","https://opportunities.rbi.org.in"],["IFSCA – GIFT City","https://ifsca.gov.in/Career"],["OJAS Gujarat","https://ojas.gujarat.gov.in"],["GPSC","https://gpsc.gujarat.gov.in"],["GSSSB","https://gsssb.gujarat.gov.in"],["National Career Service","https://www.ncs.gov.in"],["Employment News","https://employmentnews.gov.in"]];
+const PRIVATE_LINKS = [["LinkedIn – GIFT City","https://www.linkedin.com/jobs/search/?location=GIFT%20City%2C%20Gandhinagar"],["Naukri – GIFT City","https://www.naukri.com/jobs-in-gift-city"],["Indeed – GIFT City","https://in.indeed.com/jobs?l=GIFT+City%2C+Gujarat"],["GIFT City website","https://www.giftgujarat.in"]];
+
+// ---------------- storage (safe) ----------------
+const store = {
+  get(k, d){ try{ const v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); }catch{ return d; } },
+  set(k, v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch{} }
+};
+
+// ---------------- state ----------------
+let tab = "private", jobs = [], updatedAt = null, error = null, loading = false;
+let query = {private:"", govt:""}, giftOnly = {private:false, govt:false};
+let newIds = new Set();
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+function saved(){ return store.get("saved", []); }
+function isSaved(id){ return saved().some(j => j.id === id); }
+function toggleSave(job){
+  let s = saved();
+  s = s.some(j => j.id === job.id) ? s.filter(j => j.id !== job.id) : [job, ...s];
+  store.set("saved", s); render();
+}
+function byId(id){ return jobs.find(j => j.id === id) || saved().find(j => j.id === id); }
+
+const fmt = d => { try{ return new Date(d + "T00:00:00").toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"}); }catch{ return d; } };
+const daysLeft = d => d ? Math.round((new Date(d + "T00:00:00") - new Date(new Date().toDateString())) / 864e5) : null;
+const host = u => { try{ return new URL(u).hostname.replace(/^www\./,""); }catch{ return ""; } };
+
+// ---------------- data ----------------
+async function load(){
+  if (loading) return; loading = true; render();
+  try{
+    const r = await fetch(FEED_URL + "?t=" + Math.floor(Date.now()/6e5), {cache:"no-store"});
+    if (!r.ok) throw new Error(r.status);
+    const data = await r.json();
+    jobs = data.jobs || []; updatedAt = data.updatedAt; error = null;
+    store.set("cache", data);
+    const seen = store.get("seen", null);
+    if (seen){ const s = new Set(seen); jobs.forEach(j => { if (!s.has(j.id)) newIds.add(j.id); }); }
+    store.set("seen", jobs.map(j => j.id));
+    if (newIds.size && document.hidden) notifyNew([...newIds].map(byId).filter(Boolean));
+  }catch(e){
+    error = "Couldn't update — check your internet. Showing the last saved list.";
+  }
+  loading = false; render();
+}
+
+function notifyNew(list){
+  if (!("Notification" in window) || Notification.permission !== "granted" || !list.length) return;
+  const p = store.get("alerts", {on:true, priv:true, govt:true, gift:false});
+  list = list.filter(j => p.on && (!p.gift || j.giftCity) && (j.sector === "govt" ? p.govt : p.priv));
+  if (!list.length) return;
+  const title = list.length === 1 ? "New job: " + list[0].title : list.length + " new jobs added";
+  navigator.serviceWorker?.ready.then(reg => reg.showNotification(title, {body: list.slice(0,3).map(j => j.title).join(" • "), icon:"icon-192.png", badge:"icon-192.png", tag:"new-jobs"}));
+}
+
+// ---------------- render ----------------
+function jobCard(j){
+  const left = daysLeft(j.lastDate);
+  const urgent = left !== null && left <= 5;
+  const suffix = left === null ? "" : left < 0 ? " (closed)" : left === 0 ? " (today!)" : left <= 5 ? ` (${left} days left)` : "";
+  return `<div class="card" data-open="${esc(j.id)}">
+    <div class="body">
+      ${newIds.has(j.id) ? '<span class="tag t-new">NEW</span>' : ""}${j.giftCity ? '<span class="tag t-gift">GIFT City</span>' : ""}${j.sector === "govt" ? '<span class="tag t-govt">Govt</span>' : ""}
+      <div class="title">${esc(j.title)}</div>
+      ${j.organization ? `<div class="org">${esc(j.organization)}</div>` : ""}
+      ${j.location ? `<div class="meta">📍 ${esc(j.location)}</div>` : ""}
+      ${j.lastDate ? `<div class="meta ${urgent ? "urgent" : ""}">📅 Last date: ${fmt(j.lastDate)}${suffix}</div>` : ""}
+    </div>
+    <button class="save" data-save="${esc(j.id)}" aria-label="Save job">${isSaved(j.id) ? "★" : "☆"}</button>
+  </div>`;
+}
+
+function listView(isGovt){
+  const key = isGovt ? "govt" : "private";
+  const sector = jobs.filter(j => (j.sector === "govt") === isGovt);
+  const q = query[key].trim().toLowerCase();
+  const shown = sector.filter(j => (!giftOnly[key] || j.giftCity) && (!q || [j.title, j.organization, j.location].join(" ").toLowerCase().includes(q)));
+  const links = isGovt ? GOVT_PORTALS : PRIVATE_LINKS;
+  return `<div id="installBar" class="install"><span>📲 Install the app on your phone for daily job alerts</span><button id="installBtn">Install</button></div>
+    <input class="search" id="search" type="search" value="${esc(query[key])}" placeholder="${isGovt ? "Search post, department, state…" : "Search role, company, skill…"}">
+    <div class="chips">
+      <button class="chip ${!giftOnly[key] ? "on" : ""}" data-gift="0">All (${sector.length})</button>
+      <button class="chip ${giftOnly[key] ? "on" : ""}" data-gift="1">GIFT City (${sector.filter(j => j.giftCity).length})</button>
+    </div>
+    <div class="label">${isGovt ? "Official recruitment websites" : "Search more GIFT City jobs"}</div>
+    <div class="chips">${links.map(([n,u]) => `<a class="chip" href="${u}" target="_blank" rel="noopener">${esc(n)} ↗</a>`).join("")}</div>
+    ${error ? `<div class="notice">${esc(error)}</div>` : ""}
+    ${loading && !jobs.length ? '<div class="empty">Loading jobs…</div>' : ""}
+    ${!loading && !shown.length ? `<div class="empty">${sector.length ? "No jobs match your search." : "No jobs yet. The list updates every day — check back soon."}</div>` : ""}
+    <div id="list">${shown.map(jobCard).join("")}</div>`;
+}
+
+function savedView(){
+  const s = saved();
+  return s.length ? s.map(jobCard).join("") : '<div class="empty">Tap ☆ on any job to save it here for later.</div>';
+}
+
+function moreView(){
+  const p = store.get("alerts", {on:true, priv:true, govt:true, gift:false});
+  const perm = "Notification" in window ? Notification.permission : "unsupported";
+  return `<div class="panel"><h3>🔔 Job alerts</h3>
+      <div class="small">Get notified when new jobs are added. Works best after installing the app on your phone.</div>
+      ${perm === "default" ? '<button class="btn primary" id="allowNotif">Turn on notifications</button>' : ""}
+      ${perm === "denied" ? '<div class="small" style="margin-top:8px">Notifications are blocked in your browser settings.</div>' : ""}
+      ${[["on","Send me job alerts"],["priv","Private sector jobs"],["govt","Government jobs"],["gift","Only GIFT City jobs"]].map(([k,l]) =>
+        `<label class="switch">${l}<input type="checkbox" data-alert="${k}" ${p[k] ? "checked" : ""}></label>`).join("")}
+    </div>
+    <div class="panel"><h3>📲 Get the Android app</h3>
+      <div class="small">Prefer a regular app? Download it directly (Android 8+). Your phone may ask you to allow installing from your browser.</div>
+      <a class="btn outline" href="${APK_URL}">Download Android app (APK)</a>
+    </div>
+    ${DONATIONS_ENABLED ? `<div class="panel" style="text-align:center"><h3>❤️ Support this app (optional)</h3>
+      <div class="small">This app is free and every feature stays free. If it helped you and you'd like to say thanks, you can send any amount by UPI. Donations are voluntary and unlock nothing.</div>
+      <div id="qr" class="qr"></div>
+      <div><b>UPI: ${UPI_ID}</b> <button class="chip" id="copyUpi">Copy</button></div>
+      <a class="btn primary" href="${upiUri()}">Pay with any UPI app</a>
+      <div class="small" style="margin-top:6px">On a computer, scan the QR code with your phone.</div>
+    </div>` : ""}
+    <div class="panel"><h3>About</h3>
+      <p class="small">GIFT Jobs Hub collects GIFT City job openings and government recruitment notices from public sources and shows them in one place. It's free to use and needs no login.</p>
+      <p class="small"><b>Disclaimer:</b> This is an independent app. It is NOT affiliated with, endorsed by, or acting on behalf of any government, ministry, department, GIFT City company or IFSCA. Government job details come from the official websites linked on every job. Always confirm on the official website before applying, and never pay anyone to get a job.</p>
+      ${updatedAt ? `<p class="small">Job list last updated: ${esc(updatedAt)}</p>` : ""}
+      <a class="chip" href="mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent("Post a job on GIFT Jobs Hub")}">Employers: post a job for free</a>
+      <a class="chip" href="mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent("GIFT Jobs Hub – report a problem")}">Report a problem</a>
+      <a class="chip" href="privacy-policy.html">Privacy policy</a>
+    </div>`;
+}
+
+function upiUri(){ return `upi://pay?pa=${encodeURIComponent(UPI_ID)}&pn=${encodeURIComponent(UPI_NAME)}&cu=INR&tn=${encodeURIComponent("Support GIFT Jobs Hub")}`; }
+
+const SUBTITLES = {private:"Private sector jobs", govt:"Government jobs", saved:"Saved jobs", more:"Alerts, support & about"};
+function render(){
+  $("#subtitle").textContent = SUBTITLES[tab];
+  $("#refresh").style.visibility = tab === "private" || tab === "govt" ? "visible" : "hidden";
+  const main = $("#main");
+  const hadFocus = document.activeElement?.id === "search";
+  const caret = hadFocus ? document.activeElement.selectionStart : 0;
+  main.innerHTML = tab === "private" ? listView(false) : tab === "govt" ? listView(true) : tab === "saved" ? savedView() : moreView();
+  if (hadFocus){ const s = $("#search"); s.focus(); s.setSelectionRange(caret, caret); }
+  if (tab === "more" && DONATIONS_ENABLED && window.qrcode && $("#qr")){
+    const q = qrcode(0, "M"); q.addData(upiUri()); q.make();
+    $("#qr").innerHTML = q.createSvgTag({cellSize:5, margin:0, scalable:true});
+  }
+  if (deferredInstall && $("#installBar")) $("#installBar").classList.add("show");
+}
+
+function openJob(j){
+  const ways = [];
+  if (j.applyUrl) ways.push(`<a class="btn primary" href="${esc(j.applyUrl)}" target="_blank" rel="noopener">Apply now ↗</a>`);
+  if (j.companyWebsite) ways.push(`<a class="btn outline" href="${esc(j.companyWebsite)}" target="_blank" rel="noopener">🌐 ${j.sector === "govt" ? "Official website" : "Company website"}</a>`);
+  if (j.hrEmail){
+    const body = `Dear Hiring Team,\n\nI would like to apply for the position of ${j.title} at ${j.organization}. Please find my resume attached.\n\nName:\nPhone:\nQualification:\nExperience:\n\nThank you,\n`;
+    ways.push(`<a class="btn outline" href="mailto:${esc(j.hrEmail)}?subject=${encodeURIComponent("Application for " + j.title)}&body=${encodeURIComponent(body)}">✉️ Email HR: ${esc(j.hrEmail)}</a>`);
+  }
+  const src = j.sourceUrl || j.applyUrl;
+  const info = [["Location",j.location],["Salary",j.salary],["Experience",j.experience],["Posted",j.postedDate && fmt(j.postedDate)],["Last date",j.lastDate && fmt(j.lastDate)]].filter(x => x[1]);
+  $("#sheet").innerHTML = `<div class="grab"></div>
+    <span class="tag ${j.sector === "govt" ? "t-govt" : "t-new"}">${j.sector === "govt" ? "Government" : "Private"}</span>${j.giftCity ? '<span class="tag t-gift">GIFT City</span>' : ""}
+    <h2>${esc(j.title)}</h2><div class="org">${esc(j.organization)}</div>
+    ${info.length ? `<div class="info">${info.map(([k,v]) => `<div><b>${k}</b><span>${esc(v)}</span></div>`).join("")}</div>` : ""}
+    ${j.summary ? `<p>${esc(j.summary)}</p>` : ""}
+    <div class="label">How to apply</div>
+    ${ways.join("") || '<p class="small">No application link was published. Open the source below for details.</p>'}
+    <div class="row"><button class="btn" data-save="${esc(j.id)}">${isSaved(j.id) ? "★ Saved" : "☆ Save"}</button><button class="btn" id="shareBtn">Share</button></div>
+    ${src ? `<a class="src" href="${esc(src)}" target="_blank" rel="noopener">Source: ${esc([j.sourceName, host(src)].filter(Boolean).join(" · "))} — tap to verify ↗</a>` : ""}
+    <p class="small">${j.sector === "govt" ? "GIFT Jobs Hub is an independent app and is not affiliated with any government body. Information is collected from the official website shown above. Always check the official notification before applying or paying any fee." : "Never pay anyone to get a job. Genuine employers do not ask for registration or interview fees."}</p>`;
+  $("#sheetBg").classList.add("show");
+  $("#shareBtn").onclick = () => {
+    const link = j.applyUrl || j.companyWebsite || j.sourceUrl || location.href;
+    const text = `${j.title}\n${j.organization}${j.lastDate ? "\nLast date: " + fmt(j.lastDate) : ""}\n${link}\n\nFound on GIFT Jobs Hub: ${location.origin + location.pathname}`;
+    if (navigator.share) navigator.share({title:j.title, text}).catch(() => {});
+    else window.open("https://wa.me/?text=" + encodeURIComponent(text), "_blank");
+  };
+}
+
+// ---------------- events ----------------
+document.querySelector("nav").addEventListener("click", e => {
+  const b = e.target.closest("button[data-tab]"); if (!b) return;
+  tab = b.dataset.tab;
+  document.querySelectorAll("nav button").forEach(x => x.classList.toggle("on", x === b));
+  window.scrollTo(0,0); render();
+});
+document.addEventListener("click", e => {
+  const s = e.target.closest("[data-save]");
+  if (s){ e.stopPropagation(); const j = byId(s.dataset.save); if (j){ toggleSave(j); if ($("#sheetBg").classList.contains("show")) openJob(j); } return; }
+  const o = e.target.closest("[data-open]"); if (o){ const j = byId(o.dataset.open); if (j) openJob(j); return; }
+  const g = e.target.closest("[data-gift]"); if (g){ giftOnly[tab] = g.dataset.gift === "1"; render(); return; }
+  if (e.target.id === "sheetBg") $("#sheetBg").classList.remove("show");
+  if (e.target.id === "allowNotif") Notification.requestPermission().then(render);
+  if (e.target.id === "copyUpi"){ navigator.clipboard?.writeText(UPI_ID); e.target.textContent = "Copied ✓"; }
+  if (e.target.id === "installBtn" && deferredInstall){ deferredInstall.prompt(); deferredInstall = null; $("#installBar").classList.remove("show"); }
+});
+document.addEventListener("input", e => {
+  if (e.target.id === "search"){ query[tab] = e.target.value; render(); }
+  if (e.target.dataset.alert){ const p = store.get("alerts", {on:true, priv:true, govt:true, gift:false}); p[e.target.dataset.alert] = e.target.checked; store.set("alerts", p); }
+});
+document.addEventListener("keydown", e => { if (e.key === "Escape") $("#sheetBg").classList.remove("show"); });
+$("#refresh").onclick = load;
+
+// install prompt (Android Chrome)
+let deferredInstall = null;
+window.addEventListener("beforeinstallprompt", e => { e.preventDefault(); deferredInstall = e; render(); });
+
+// offline support + daily background check where the browser allows it
+if ("serviceWorker" in navigator){
+  navigator.serviceWorker.register("sw.js").then(async reg => {
+    try{
+      if ("periodicSync" in reg){
+        const st = await navigator.permissions.query({name:"periodic-background-sync"});
+        if (st.state === "granted") await reg.periodicSync.register("check-jobs", {minInterval: 24*60*60*1000});
+      }
+    }catch{}
+  }).catch(() => {});
+}
+document.addEventListener("visibilitychange", () => { if (!document.hidden && Date.now() - (store.get("lastLoad", 0)) > 30*60*1000){ store.set("lastLoad", Date.now()); load(); } });
+
+// start: show cached list immediately, then refresh
+const cached = store.get("cache", null);
+if (cached){ jobs = cached.jobs || []; updatedAt = cached.updatedAt; }
+render(); store.set("lastLoad", Date.now()); load();
+</script>
+</body>
+</html>

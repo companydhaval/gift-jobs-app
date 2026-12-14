@@ -53,7 +53,7 @@ jobs:
           OWNER_REPO="${{ github.repository }}"
           OWNER="${{ github.repository_owner }}"
           REPO="${OWNER_REPO#*/}"
-          ./gradlew --no-daemon assembleDebug bundleRelease \
+          ./gradlew --no-daemon assembleDebug assembleRelease bundleRelease \
             -PFEED_URL="https://raw.githubusercontent.com/${OWNER_REPO}/${{ github.ref_name }}/feed/jobs.json" \
             -PPRIVACY_URL="https://${OWNER}.github.io/${REPO}/privacy-policy.html" \
             -PVERSION_CODE="${{ github.run_number }}" \
@@ -69,13 +69,24 @@ jobs:
           name: app-release-aab
           path: app/build/outputs/bundle/release/app-release.aab
 
+      # The download link always points at GIFT-Jobs-Hub.apk in the latest release:
+      # the signed release APK when your upload key is set up, otherwise the debug APK.
+      - name: Pick the APK to share
+        run: |
+          if [ -f app/build/outputs/apk/release/app-release.apk ]; then
+            cp app/build/outputs/apk/release/app-release.apk GIFT-Jobs-Hub.apk
+          else
+            echo "::warning::Upload key not set up — sharing the debug APK. Users will need to reinstall once the key is added."
+            cp app/build/outputs/apk/debug/app-debug.apk GIFT-Jobs-Hub.apk
+          fi
+
       # Publish the files as a GitHub release so they can be downloaded with a plain link.
       - name: Publish build files
         uses: softprops/action-gh-release@v2
         with:
           tag_name: build-${{ github.run_number }}
           name: Build ${{ github.run_number }}
-          prerelease: true
+          make_latest: true
           files: |
-            app/build/outputs/apk/debug/app-debug.apk
+            GIFT-Jobs-Hub.apk
             app/build/outputs/bundle/release/app-release.aab
