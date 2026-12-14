@@ -37,8 +37,11 @@ MAX_DETAIL_FETCHES = 25         # detail pages opened per run to look for apply 
 UA = "Mozilla/5.0 (Linux; Android 14) GiftJobsHubBot/1.0 (+job listing aggregator)"
 
 JOB_WORDS = re.compile(
-    r"recruit|vacanc|advertis|advt|notification for|engagement|walk[- ]?in|apprentice|"
-    r"hiring|opening|post of|posts of|positions?|appointment|deputation|contract basis|career",
+    r"recruit|vacanc|advertisement no|advt|notification for|engagement of|walk[- ]?in|apprentice|"
+    r"hiring|posts? of|applications? (are |is )?invited|inviting applications|appointment of|"
+    r"deputation|contract basis|contractual|project (staff|positions?|fellow|assistant)|"
+    r"(junior|senior) (research|resident)|research fellow|trainee|officers? in grade|"
+    r"advertisement for (the )?(post|position)|positions? of|vacancy notice",
     re.I,
 )
 NOT_JOB_WORDS = re.compile(
@@ -46,6 +49,18 @@ NOT_JOB_WORDS = re.compile(
     r"interview schedule|shortlist(ed)?|selected candidates|tenders?|rti|archives?|login|extension of (the )?last date|corrigendum|addendum)\b",
     re.I,
 )
+# link text that says nothing about the job: use the table row's text instead
+GENERIC_LINK = re.compile(r"^(download|view|click here|read more|details|apply|pdf|advertisement)\b|\(\d+(\.\d+)? ?(kb|mb)\)|^(english|hindi)", re.I)
+NAV_TITLE = re.compile(r"\b(faqs?|home|career progression|career development|about|current opportunities|view all|centre wise)\b", re.I)
+DEVANAGARI = re.compile(r"[\u0900-\u097F]")
+
+
+def is_job_title(title: str) -> bool:
+    if len(title) < 20 or NAV_TITLE.search(title) or NOT_JOB_WORDS.search(title):
+        return False
+    if len(DEVANAGARI.findall(title)) > len(title) * 0.3:   # Hindi duplicate of an English notice
+        return False
+    return bool(JOB_WORDS.search(title))
 GIFT_WORDS = re.compile(r"gift\s*city|gift\s*sez|giftcl|ifsca|\bifsc\b", re.I)
 EMAIL_RE = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
 HR_EMAIL_HINT = re.compile(r"hr|career|recruit|job|hiring|talent|people", re.I)
@@ -164,7 +179,7 @@ def read_rss(session, src) -> list[dict]:
     for e in feed.entries:
         title = clean(e.get("title"))
         link = e.get("link") or None
-        if not title or (src.get("filter", True) and not JOB_WORDS.search(title)) or NOT_JOB_WORDS.search(title):
+        if not title or NOT_JOB_WORDS.search(title) or (src.get("filter", True) and not is_job_title(title)):
             continue
         summary = clean(BeautifulSoup(e.get("summary", ""), "html.parser").get_text(" "))
         job = make_job(src, title, link, f"{title} {summary}", pick_email(summary))
@@ -194,8 +209,7 @@ def row_title(a) -> str | None:
 
 def read_links(session, src) -> list[dict]:
     """Generic reader for official 'Careers / Recruitment / What's new' pages."""
-    html = get(session, src["url"]).text
-    soup = BeautifulSoup(html, "html.parser")
+    soup = BeautifulSoup(get(session, src["url"]).content, "html.parser")
     for tag in soup(["script", "style", "nav", "header", "footer"]):
         tag.decompose()
     page_host = urlparse(src["url"]).netloc
@@ -207,10 +221,8 @@ def read_links(session, src) -> list[dict]:
         link = urljoin(src["url"], href)
         anchor = clean(a.get_text(" "))
         context = row_text_for(a)
-        title = anchor if len(anchor) >= 15 else (row_title(a) or context)
-        if len(title) < 15 or link in seen:
-            continue
-        if not JOB_WORDS.search(f"{title} {link}") or NOT_JOB_WORDS.search(title):
+        title = anchor if len(anchor) >= 15 and not GENERIC_LINK.search(anchor) else (row_title(a) or context)
+        if link in seen or not is_job_title(title):
             continue
         # stay on the official site unless it links to a well-known application portal
         host = urlparse(link).netloc
@@ -228,7 +240,7 @@ def read_links(session, src) -> list[dict]:
 
 def read_table(session, src) -> list[dict]:
     """For pages that list openings as table rows without a link per job."""
-    soup = BeautifulSoup(get(session, src["url"]).text, "html.parser")
+    soup = BeautifulSoup(get(session, src["url"]).content, "html.parser")
     jobs = []
     for tr in soup.find_all("tr"):
         cells = tr.find_all(["td", "th"])
@@ -337,6 +349,8 @@ def build(sources: list[dict], previous: list[dict], session=None) -> list[dict]
         except Exception as e:  # noqa: BLE001
             log(f"FAIL {src['name']}: {e}")
 
+    manual_ids = {j["id"] for j in load_manual()}
+    previous = [j for j in previous if j["id"] in manual_ids or is_job_title(j.get("title", ""))]
     prev_by_id = {j["id"]: j for j in previous}
     new_only = [j for j in fresh if j["id"] not in prev_by_id]
     enrich(session, new_only)

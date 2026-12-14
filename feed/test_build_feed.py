@@ -93,9 +93,9 @@ def test_table_reader_keeps_open_and_drops_expired():
 
 
 def test_previous_jobs_survive_when_a_source_fails():
-    old = {"id": "abc", "title": "Old open job", "sector": "govt", "lastDate": FUTURE.isoformat(),
+    old = {"id": "abc", "title": "Recruitment of Old Open Job posts", "sector": "govt", "lastDate": FUTURE.isoformat(),
            "firstSeen": PAST.isoformat()}
-    expired = {"id": "def", "title": "Old closed job", "sector": "govt", "lastDate": PAST.isoformat()}
+    expired = {"id": "def", "title": "Recruitment of Old Closed Job posts", "sector": "govt", "lastDate": PAST.isoformat()}
     ids = {j["id"] for j in run([old, expired])}
     assert "abc" in ids and "def" not in ids
 
