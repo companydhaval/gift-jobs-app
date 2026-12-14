@@ -62,8 +62,13 @@ DATE_PATTERNS = [
 
 
 # ----------------------------------------------------------------- helpers
+STATUS: list[str] = []
+
+
 def log(*a):
-    print(*a, file=sys.stderr, flush=True)
+    msg = " ".join(str(x) for x in a)
+    STATUS.append(msg)
+    print(msg, file=sys.stderr, flush=True)
 
 
 def clean(text: str | None) -> str:
@@ -111,7 +116,7 @@ def site_root(url: str) -> str:
 
 
 def get(session: requests.Session, url: str) -> requests.Response:
-    r = session.get(url, timeout=30, headers={"User-Agent": UA, "Accept-Language": "en-IN,en;q=0.9"})
+    r = session.get(url, timeout=25, headers={"User-Agent": UA, "Accept-Language": "en-IN,en;q=0.9"})
     r.raise_for_status()
     return r
 
@@ -372,6 +377,8 @@ def main() -> int:
     }
     OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
     log(f"Wrote {len(jobs)} jobs to {OUT}")
+    # Plain-text report of the last run (which sources worked), kept in the repo.
+    (HERE / "last_run.txt").write_text(payload["updatedAt"] + "\n" + "\n".join(STATUS) + "\n", encoding="utf-8")
     return 0
 
 
