@@ -1,11 +1,17 @@
-14 Dec 2026, 02:49 PM IST
-FAIL UPSC – Recruitment advertisements: 403 Client Error: Forbidden for url: https://www.upsc.gov.in/rss-feed/
-FAIL UPSC – Advertisements page: 403 Client Error: Forbidden for url: https://www.upsc.gov.in/advertisements/
+14 Dec 2026, 02:53 PM IST
 OK   IFSCA – Careers: 0 jobs
-FAIL GIFT City Company – Current openings: 404 Client Error: Not Found for url: https://accreditation.giftgujarat.in/current-openings.aspx
-OK   RBI – Opportunities: 15 jobs
+OK   RBI – Opportunities: 0 jobs
 OK   STPI – Careers: 0 jobs
 FAIL GPSC – Gujarat Public Service Commission: HTTPSConnectionPool(host='gpsc.gujarat.gov.in', port=443): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPSConnection(host='gpsc.gujarat.gov.in', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
 FAIL GSSSB – Gujarat Subordinate Service Selection Board: HTTPSConnectionPool(host='gsssb.gujarat.gov.in', port=443): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPSConnection(host='gsssb.gujarat.gov.in', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
 FAIL OJAS Gujarat: HTTPSConnectionPool(host='ojas.gujarat.gov.in', port=443): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPSConnection(host='ojas.gujarat.gov.in', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
-Wrote 15 jobs to /home/runner/work/gift-jobs-app/gift-jobs-app/feed/jobs.json
+OK   SBI – Current openings: 40 jobs
+FAIL NABARD – Careers: HTTPSConnectionPool(host='www.nabard.org', port=443): Max retries exceeded with url: /careers-notices1.aspx?cid=693&id=26 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nabard.org', port=443) at 0x7894b22e7f20>, 'Connection to www.nabard.org timed out. (connect timeout=25)'))
+OK   ISRO – Careers: 23 jobs
+FAIL DRDO – Careers: HTTPSConnectionPool(host='www.drdo.gov.in', port=443): Max retries exceeded with url: /drdo/careers (Caused by NewConnectionError("HTTPSConnection(host='www.drdo.gov.in', port=443): Failed to establish a new connection: [Errno 111] Connection refused"))
+OK   AAI – Recruitment: 0 jobs
+FAIL BEL – Job notifications: HTTPSConnectionPool(host='bel-india.in', port=443): Max retries exceeded with url: /job-notifications/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))
+OK   AIIMS New Delhi – Recruitment: 31 jobs
+OK   IIT Gandhinagar – Careers: 8 jobs
+FAIL Employment News: HTTPSConnectionPool(host='employmentnews.gov.in', port=443): Max retries exceeded with url: /NewEmp/Home.aspx (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)')))
+Wrote 101 jobs to /home/runner/work/gift-jobs-app/gift-jobs-app/feed/jobs.json
