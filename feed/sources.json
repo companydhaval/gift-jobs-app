@@ -8,7 +8,9 @@
       "sector": "govt",
       "organization": "Union Public Service Commission (UPSC)",
       "website": "https://upsc.gov.in",
-      "filter": false
+      "filter": false,
+      "enabled": false,
+      "_note": "Site refuses automated access (403); linked in the app instead"
     },
     {
       "name": "UPSC – Advertisements page",
@@ -16,7 +18,9 @@
       "url": "https://www.upsc.gov.in/advertisements/",
       "sector": "govt",
       "organization": "Union Public Service Commission (UPSC)",
-      "website": "https://upsc.gov.in"
+      "website": "https://upsc.gov.in",
+      "enabled": false,
+      "_note": "Site refuses automated access (403); linked in the app instead"
     },
     {
       "name": "IFSCA – Careers",
@@ -36,7 +40,9 @@
       "organization": "GIFT City Company Ltd (Govt. of Gujarat undertaking)",
       "website": "https://www.giftgujarat.in",
       "location": "GIFT City, Gandhinagar",
-      "giftCity": true
+      "giftCity": true,
+      "enabled": false,
+      "_note": "Page returns 404; find the new careers URL"
     },
     {
       "name": "RBI – Opportunities",
@@ -80,6 +86,79 @@
       "organization": "Govt. of Gujarat (OJAS)",
       "website": "https://ojas.gujarat.gov.in",
       "location": "Gujarat"
+    },
+    {
+      "name": "SBI – Current openings",
+      "type": "links",
+      "url": "https://sbi.co.in/web/careers/current-openings",
+      "sector": "govt",
+      "organization": "State Bank of India",
+      "website": "https://sbi.co.in"
+    },
+    {
+      "name": "NABARD – Careers",
+      "type": "links",
+      "url": "https://www.nabard.org/careers-notices1.aspx?cid=693&id=26",
+      "sector": "govt",
+      "organization": "NABARD",
+      "website": "https://www.nabard.org"
+    },
+    {
+      "name": "ISRO – Careers",
+      "type": "links",
+      "url": "https://www.isro.gov.in/Careers.html",
+      "sector": "govt",
+      "organization": "Indian Space Research Organisation (ISRO)",
+      "website": "https://www.isro.gov.in"
+    },
+    {
+      "name": "DRDO – Careers",
+      "type": "links",
+      "url": "https://www.drdo.gov.in/drdo/careers",
+      "sector": "govt",
+      "organization": "DRDO",
+      "website": "https://www.drdo.gov.in"
+    },
+    {
+      "name": "AAI – Recruitment",
+      "type": "links",
+      "url": "https://www.aai.aero/en/careers/recruitment",
+      "sector": "govt",
+      "organization": "Airports Authority of India",
+      "website": "https://www.aai.aero"
+    },
+    {
+      "name": "BEL – Job notifications",
+      "type": "links",
+      "url": "https://bel-india.in/job-notifications/",
+      "sector": "govt",
+      "organization": "Bharat Electronics Ltd",
+      "website": "https://bel-india.in"
+    },
+    {
+      "name": "AIIMS New Delhi – Recruitment",
+      "type": "links",
+      "url": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment",
+      "sector": "govt",
+      "organization": "AIIMS New Delhi",
+      "website": "https://www.aiims.edu"
+    },
+    {
+      "name": "IIT Gandhinagar – Careers",
+      "type": "links",
+      "url": "https://iitgn.ac.in/careers",
+      "sector": "govt",
+      "organization": "IIT Gandhinagar",
+      "website": "https://iitgn.ac.in",
+      "location": "Gandhinagar, Gujarat"
+    },
+    {
+      "name": "Employment News",
+      "type": "links",
+      "url": "https://employmentnews.gov.in/NewEmp/Home.aspx",
+      "sector": "govt",
+      "organization": "Employment News (Govt. of India)",
+      "website": "https://employmentnews.gov.in"
     }
   ]
 }

@@ -43,7 +43,7 @@ JOB_WORDS = re.compile(
 )
 NOT_JOB_WORDS = re.compile(
     r"\b(results?|answer keys?|admit cards?|call letters?|syllabus|marks|cut[- ]?off|merit list|"
-    r"interview schedule|shortlist(ed)?|selected candidates|tenders?|rti|archives?|login)\b",
+    r"interview schedule|shortlist(ed)?|selected candidates|tenders?|rti|archives?|login|extension of (the )?last date|corrigendum|addendum)\b",
     re.I,
 )
 GIFT_WORDS = re.compile(r"gift\s*city|gift\s*sez|giftcl|ifsca|\bifsc\b", re.I)
