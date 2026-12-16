@@ -1,7 +1,26 @@
 {
- "updatedAt": "16 Dec 2026, 05:28 PM IST",
- "count": 32,
+ "updatedAt": "17 Dec 2026, 01:10 AM IST",
+ "count": 31,
  "jobs": [
+  {
+   "id": "a92c4f5b67b8c38e",
+   "title": "Current Openings Back State Bank of India provides many opportunities for young graduates as well as experienced professionals for accelerated career growth. Discover all the opportunities below to jo",
+   "organization": "State Bank of India",
+   "sector": "govt",
+   "location": null,
+   "giftCity": false,
+   "postedDate": "2026-12-17",
+   "lastDate": null,
+   "applyUrl": "https://sbi.co.in/web/careers/",
+   "companyWebsite": "https://sbi.co.in",
+   "hrEmail": null,
+   "salary": null,
+   "experience": null,
+   "summary": null,
+   "sourceName": "SBI – Current openings",
+   "sourceUrl": "https://sbi.co.in/web/careers/current-openings",
+   "firstSeen": "2026-12-17"
+  },
   {
    "id": "1f2036c892d06a80",
    "title": "Employment Notice No. 03/2026/STPINEXT/EP Applications are invited online from the eligible candidates for Electropreneur Park, Bhubaneswar, Odisha for the following position: Manager (Administration ",
@@ -19,25 +38,6 @@
    "summary": null,
    "sourceName": "STPI – Careers",
    "sourceUrl": "https://www.stpi.in/careers",
-   "firstSeen": "2026-12-16"
-  },
-  {
-   "id": "a92c4f5b67b8c38e",
-   "title": "Current Openings Back State Bank of India provides many opportunities for young graduates as well as experienced professionals for accelerated career growth. Discover all the opportunities below to jo",
-   "organization": "State Bank of India",
-   "sector": "govt",
-   "location": null,
-   "giftCity": false,
-   "postedDate": "2026-12-16",
-   "lastDate": null,
-   "applyUrl": "https://sbi.co.in/web/careers/",
-   "companyWebsite": "https://sbi.co.in",
-   "hrEmail": null,
-   "salary": null,
-   "experience": null,
-   "summary": null,
-   "sourceName": "SBI – Current openings",
-   "sourceUrl": "https://sbi.co.in/web/careers/current-openings",
    "firstSeen": "2026-12-16"
   },
   {
@@ -304,25 +304,6 @@
    "summary": null,
    "sourceName": "RBI – Opportunities",
    "sourceUrl": "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx",
-   "firstSeen": "2026-12-14"
-  },
-  {
-   "id": "3225bc73dc852eef",
-   "title": "Advt No.ISTRAC:02:2026 dated 27.06.2026,Date of conducting the Skill Test: 07-16 December 2026. Read More",
-   "organization": "Indian Space Research Organisation (ISRO)",
-   "sector": "govt",
-   "location": null,
-   "giftCity": false,
-   "postedDate": "2026-12-14",
-   "lastDate": "2026-12-16",
-   "applyUrl": "https://www.isro.gov.in/ISTRACRecruitment4.html",
-   "companyWebsite": "https://www.isro.gov.in",
-   "hrEmail": null,
-   "salary": null,
-   "experience": null,
-   "summary": null,
-   "sourceName": "ISRO – Careers",
-   "sourceUrl": "https://www.isro.gov.in/Careers.html",
    "firstSeen": "2026-12-14"
   },
   {
