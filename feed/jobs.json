@@ -1,6 +1,6 @@
 {
- "updatedAt": "17 Dec 2026, 09:33 PM IST",
- "count": 31,
+ "updatedAt": "18 Dec 2026, 11:27 AM IST",
+ "count": 30,
  "jobs": [
   {
    "id": "d30d784d09206d1a",
@@ -11,7 +11,7 @@
    "giftCity": false,
    "postedDate": "2026-12-17",
    "lastDate": "2027-01-01",
-   "applyUrl": "https://docs.google.com/forms/d/e/1FAIpQLScR-IiuHHVmtEiMQT-ihiWIKsz7mey1IFT1Ed1rRG2T0tsiOQ/viewform",
+   "applyUrl": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment?id=25445",
    "companyWebsite": "https://www.aiims.edu",
    "hrEmail": null,
    "salary": null,
@@ -288,44 +288,6 @@
    "firstSeen": "2026-12-14"
   },
   {
-   "id": "69326e7cd7a9726f",
-   "title": "Engagement of Bank’s Medical Consultant (BMC) on Contractual Basis with Fixed Hourly Remuneration at Reserve Bank of India, Bhubaneswar",
-   "organization": "Reserve Bank of India",
-   "sector": "govt",
-   "location": null,
-   "giftCity": false,
-   "postedDate": "2026-12-14",
-   "lastDate": null,
-   "applyUrl": "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5176",
-   "companyWebsite": "https://opportunities.rbi.org.in",
-   "hrEmail": null,
-   "salary": null,
-   "experience": null,
-   "summary": null,
-   "sourceName": "RBI – Opportunities",
-   "sourceUrl": "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx",
-   "firstSeen": "2026-12-14"
-  },
-  {
-   "id": "a15d2131fffa47ef",
-   "title": "Applications are invited for temporary posts under research project in Deptt. of Obstetrics & Gynaecology, AIIMS, New Delhi.",
-   "organization": "AIIMS New Delhi",
-   "sector": "govt",
-   "location": null,
-   "giftCity": false,
-   "postedDate": "2026-12-14",
-   "lastDate": "2026-12-17",
-   "applyUrl": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment?id=25242",
-   "companyWebsite": "https://www.aiims.edu",
-   "hrEmail": null,
-   "salary": null,
-   "experience": null,
-   "summary": null,
-   "sourceName": "AIIMS New Delhi – Recruitment",
-   "sourceUrl": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment",
-   "firstSeen": "2026-12-14"
-  },
-  {
    "id": "197ee51e9bd5240c",
    "title": "Applications are invited for temporary posts under research project in Deptt. of Anatomy, AIIMS, New Delhi.",
    "organization": "AIIMS New Delhi",
@@ -532,6 +494,25 @@
    "summary": null,
    "sourceName": "AIIMS New Delhi – Recruitment",
    "sourceUrl": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment",
+   "firstSeen": "2026-12-14"
+  },
+  {
+   "id": "69326e7cd7a9726f",
+   "title": "Engagement of Bank’s Medical Consultant (BMC) on Contractual Basis with Fixed Hourly Remuneration at Reserve Bank of India, Bhubaneswar",
+   "organization": "Reserve Bank of India",
+   "sector": "govt",
+   "location": null,
+   "giftCity": false,
+   "postedDate": "2026-12-14",
+   "lastDate": null,
+   "applyUrl": "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5176",
+   "companyWebsite": "https://opportunities.rbi.org.in",
+   "hrEmail": null,
+   "salary": null,
+   "experience": null,
+   "summary": null,
+   "sourceName": "RBI – Opportunities",
+   "sourceUrl": "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx",
    "firstSeen": "2026-12-14"
   },
   {
