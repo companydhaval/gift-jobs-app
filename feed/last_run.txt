@@ -1,4 +1,4 @@
-18 Dec 2026, 09:28 PM IST
+19 Dec 2026, 11:16 AM IST
 OK   IFSCA – Careers: 0 jobs
 OK   RBI – Opportunities: 8 jobs
 OK   STPI – Careers: 1 jobs
@@ -6,12 +6,12 @@ FAIL GPSC – Gujarat Public Service Commission: HTTPSConnectionPool(host='gpsc.
 FAIL GSSSB – Gujarat Subordinate Service Selection Board: HTTPSConnectionPool(host='gsssb.gujarat.gov.in', port=443): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPSConnection(host='gsssb.gujarat.gov.in', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
 FAIL OJAS Gujarat: HTTPSConnectionPool(host='ojas.gujarat.gov.in', port=443): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPSConnection(host='ojas.gujarat.gov.in', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
 FAIL SBI – Current openings: 404 Client Error: Not Found for url: https://sbi.bank.in/web/careers/current-openings
-FAIL NABARD – Careers: HTTPSConnectionPool(host='www.nabard.org', port=443): Max retries exceeded with url: /careers-notices1.aspx?cid=693&id=26 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nabard.org', port=443) at 0x7f6b17bf5f40>, 'Connection to www.nabard.org timed out. (connect timeout=25)'))
+FAIL NABARD – Careers: HTTPSConnectionPool(host='www.nabard.org', port=443): Max retries exceeded with url: /careers-notices1.aspx?cid=693&id=26 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nabard.org', port=443) at 0x7fd21bfedf10>, 'Connection to www.nabard.org timed out. (connect timeout=25)'))
 OK   ISRO – Careers: 14 jobs
 FAIL DRDO – Careers: HTTPSConnectionPool(host='www.drdo.gov.in', port=443): Max retries exceeded with url: /drdo/careers (Caused by NewConnectionError("HTTPSConnection(host='www.drdo.gov.in', port=443): Failed to establish a new connection: [Errno 111] Connection refused"))
 OK   AAI – Recruitment: 0 jobs
 FAIL BEL – Job notifications: HTTPSConnectionPool(host='bel-india.in', port=443): Max retries exceeded with url: /job-notifications/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))
-OK   AIIMS New Delhi – Recruitment: 12 jobs
+OK   AIIMS New Delhi – Recruitment: 10 jobs
 OK   IIT Gandhinagar – Careers: 0 jobs
 OK   Employment News: 0 jobs
-Wrote 30 jobs to /home/runner/work/gift-jobs-app/gift-jobs-app/feed/jobs.json
+Wrote 28 jobs to /home/runner/work/gift-jobs-app/gift-jobs-app/feed/jobs.json
