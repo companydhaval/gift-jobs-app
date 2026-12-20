@@ -1,7 +1,26 @@
 {
- "updatedAt": "19 Dec 2026, 08:42 PM IST",
- "count": 28,
+ "updatedAt": "20 Dec 2026, 11:12 AM IST",
+ "count": 29,
  "jobs": [
+  {
+   "id": "896e4110ae4e7e5d",
+   "title": "EMPLOYMENT NOTICE No. STPI/PUN/TECH/COE/NERV/2026-2027/1 Applications are invited online from the eligible candidates for NERVE - A CoE in NextGen Intelligent Solutions for core sector at Nagpur for t",
+   "organization": "Software Technology Parks of India (STPI)",
+   "sector": "govt",
+   "location": null,
+   "giftCity": false,
+   "postedDate": "2026-12-20",
+   "lastDate": "2027-01-08",
+   "applyUrl": "https://www.stpi.in/sites/default/files/career-documents/notice201226.pdf",
+   "companyWebsite": "https://www.stpi.in",
+   "hrEmail": null,
+   "salary": null,
+   "experience": null,
+   "summary": null,
+   "sourceName": "STPI – Careers",
+   "sourceUrl": "https://www.stpi.in/careers",
+   "firstSeen": "2026-12-20"
+  },
   {
    "id": "d30d784d09206d1a",
    "title": "Applications are invited for post ( Project Research Scientist- I, Non Medical) Deptt. of Obstetrics & Gynecology, AIIMS (project Code I-2041)",
