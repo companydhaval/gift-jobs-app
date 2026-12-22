@@ -1,7 +1,26 @@
 {
- "updatedAt": "22 Dec 2026, 12:57 AM IST",
- "count": 26,
+ "updatedAt": "22 Dec 2026, 12:35 PM IST",
+ "count": 27,
  "jobs": [
+  {
+   "id": "49dc9c68f2ab2d7e",
+   "title": "अनुबंध आधारित पद हेतु SET Facility विभाग, एम्स में आवेदन आमंत्रित किए जाते है/Applications are invited for contractual post for Research project at Dept. of SET Facility, AIIMS",
+   "organization": "AIIMS New Delhi",
+   "sector": "govt",
+   "location": null,
+   "giftCity": false,
+   "postedDate": "2026-12-22",
+   "lastDate": "2026-12-31",
+   "applyUrl": "https://docs.google.com/forms/d/e/1FAIpQLScR-IiuHHVmtEiMQT-ihiWIKsz7mey1IFT1Ed1rRG2T0tsiOQ/viewform",
+   "companyWebsite": "https://www.aiims.edu",
+   "hrEmail": null,
+   "salary": null,
+   "experience": null,
+   "summary": null,
+   "sourceName": "AIIMS New Delhi – Recruitment",
+   "sourceUrl": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment",
+   "firstSeen": "2026-12-22"
+  },
   {
    "id": "896e4110ae4e7e5d",
    "title": "EMPLOYMENT NOTICE No. STPI/PUN/TECH/COE/NERV/2026-2027/1 Applications are invited online from the eligible candidates for NERVE - A CoE in NextGen Intelligent Solutions for core sector at Nagpur for t",
