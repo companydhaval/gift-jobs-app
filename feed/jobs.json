@@ -1,7 +1,26 @@
 {
- "updatedAt": "23 Dec 2026, 12:06 PM IST",
- "count": 24,
+ "updatedAt": "23 Dec 2026, 10:23 PM IST",
+ "count": 25,
  "jobs": [
+  {
+   "id": "8d4c62983e6a9676",
+   "title": "MOHFW में टेक्निकल कोआंर्डिनेटर के पद हेतु आवेदन आमंत्रित किए जाते हैApplications are invited for post of Technical Coordinator in MOHFW project at Dept. of Pediatrics, AIIMS (Project Code N-2806)",
+   "organization": "AIIMS New Delhi",
+   "sector": "govt",
+   "location": null,
+   "giftCity": false,
+   "postedDate": "2026-12-23",
+   "lastDate": "2027-01-04",
+   "applyUrl": "https://docs.google.com/forms/d/e/1FAIpQLScR-IiuHHVmtEiMQT-ihiWIKsz7mey1IFT1Ed1rRG2T0tsiOQ/viewform",
+   "companyWebsite": "https://www.aiims.edu",
+   "hrEmail": null,
+   "salary": null,
+   "experience": null,
+   "summary": null,
+   "sourceName": "AIIMS New Delhi – Recruitment",
+   "sourceUrl": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment",
+   "firstSeen": "2026-12-23"
+  },
   {
    "id": "49dc9c68f2ab2d7e",
    "title": "अनुबंध आधारित पद हेतु SET Facility विभाग, एम्स में आवेदन आमंत्रित किए जाते है/Applications are invited for contractual post for Research project at Dept. of SET Facility, AIIMS",
