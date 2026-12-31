@@ -1,7 +1,26 @@
 {
- "updatedAt": "30 Dec 2026, 10:48 PM IST",
- "count": 33,
+ "updatedAt": "31 Dec 2026, 12:56 PM IST",
+ "count": 34,
  "jobs": [
+  {
+   "id": "27b04c4673c8b6a8",
+   "title": "Edit Window for Candidates to Modify/ Rectify Application Form - Recruitment for the Post of Officers in Grade ‘A’ (Direct Recruit-DR) (On Probation-OP) (General) in Combined Seniority Group (CSG) Cad",
+   "organization": "Reserve Bank of India",
+   "sector": "govt",
+   "location": null,
+   "giftCity": false,
+   "postedDate": "2026-12-31",
+   "lastDate": "2027-01-01",
+   "applyUrl": "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5272",
+   "companyWebsite": "https://opportunities.rbi.org.in",
+   "hrEmail": null,
+   "salary": null,
+   "experience": null,
+   "summary": null,
+   "sourceName": "RBI – Opportunities",
+   "sourceUrl": "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx",
+   "firstSeen": "2026-12-31"
+  },
   {
    "id": "d425b3056f133fba",
    "title": "Engagement of Part-Time Medical Consultant (MC) in the Bank on Contract Basis with Fixed Hourly Remuneration, Kolkata",
