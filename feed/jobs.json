@@ -1,7 +1,26 @@
 {
- "updatedAt": "31 Dec 2026, 11:01 PM IST",
+ "updatedAt": "01 Jan 2027, 01:12 PM IST",
  "count": 34,
  "jobs": [
+  {
+   "id": "4e5a1189eb4a1b21",
+   "title": "Lateral Recruitment of Liaison Officers on Full-Time Contract Basis in Reserve Bank of India",
+   "organization": "Reserve Bank of India",
+   "sector": "govt",
+   "location": null,
+   "giftCity": false,
+   "postedDate": "2027-01-01",
+   "lastDate": "2027-01-15",
+   "applyUrl": "https://ibpsreg.ibps.in/rbiclodec26/",
+   "companyWebsite": "https://opportunities.rbi.org.in",
+   "hrEmail": "documentsrbisb@rbi.org.in",
+   "salary": null,
+   "experience": null,
+   "summary": null,
+   "sourceName": "RBI – Opportunities",
+   "sourceUrl": "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx",
+   "firstSeen": "2027-01-01"
+  },
   {
    "id": "27b04c4673c8b6a8",
    "title": "Edit Window for Candidates to Modify/ Rectify Application Form - Recruitment for the Post of Officers in Grade ‘A’ (Direct Recruit-DR) (On Probation-OP) (General) in Combined Seniority Group (CSG) Cad",
@@ -20,6 +39,25 @@
    "sourceName": "RBI – Opportunities",
    "sourceUrl": "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx",
    "firstSeen": "2026-12-31"
+  },
+  {
+   "id": "d425b3056f133fba",
+   "title": "Engagement of Part-Time Medical Consultant (MC) in the Bank on Contract Basis with Fixed Hourly Remuneration, Kolkata",
+   "organization": "Reserve Bank of India",
+   "sector": "govt",
+   "location": null,
+   "giftCity": false,
+   "postedDate": "2026-12-29",
+   "lastDate": "2027-01-18",
+   "applyUrl": "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5269",
+   "companyWebsite": "https://opportunities.rbi.org.in",
+   "hrEmail": null,
+   "salary": null,
+   "experience": null,
+   "summary": null,
+   "sourceName": "RBI – Opportunities",
+   "sourceUrl": "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx",
+   "firstSeen": "2026-12-29"
   },
   {
    "id": "9a4453f824416e68",
@@ -155,25 +193,6 @@
    "firstSeen": "2026-12-29"
   },
   {
-   "id": "d425b3056f133fba",
-   "title": "Engagement of Part-Time Medical Consultant (MC) in the Bank on Contract Basis with Fixed Hourly Remuneration, Kolkata",
-   "organization": "Reserve Bank of India",
-   "sector": "govt",
-   "location": null,
-   "giftCity": false,
-   "postedDate": "2026-12-29",
-   "lastDate": "2027-01-18",
-   "applyUrl": "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5269",
-   "companyWebsite": "https://opportunities.rbi.org.in",
-   "hrEmail": null,
-   "salary": null,
-   "experience": null,
-   "summary": null,
-   "sourceName": "RBI – Opportunities",
-   "sourceUrl": "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx",
-   "firstSeen": "2026-12-29"
-  },
-  {
    "id": "a267ffcb384b71b3",
    "title": "Applications are invited for temporary post under research project at Centre for Community Medicine, AIIMS.",
    "organization": "AIIMS New Delhi",
@@ -248,25 +267,6 @@
    "sourceName": "AIIMS New Delhi – Recruitment",
    "sourceUrl": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment",
    "firstSeen": "2026-12-23"
-  },
-  {
-   "id": "49dc9c68f2ab2d7e",
-   "title": "अनुबंध आधारित पद हेतु SET Facility विभाग, एम्स में आवेदन आमंत्रित किए जाते है/Applications are invited for contractual post for Research project at Dept. of SET Facility, AIIMS",
-   "organization": "AIIMS New Delhi",
-   "sector": "govt",
-   "location": null,
-   "giftCity": false,
-   "postedDate": "2026-12-22",
-   "lastDate": "2026-12-31",
-   "applyUrl": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment?id=25486",
-   "companyWebsite": "https://www.aiims.edu",
-   "hrEmail": null,
-   "salary": null,
-   "experience": null,
-   "summary": null,
-   "sourceName": "AIIMS New Delhi – Recruitment",
-   "sourceUrl": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment",
-   "firstSeen": "2026-12-22"
   },
   {
    "id": "896e4110ae4e7e5d",
