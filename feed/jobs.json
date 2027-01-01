@@ -1,7 +1,26 @@
 {
- "updatedAt": "01 Jan 2027, 01:12 PM IST",
- "count": 34,
+ "updatedAt": "01 Jan 2027, 11:14 PM IST",
+ "count": 35,
  "jobs": [
+  {
+   "id": "9ccd51a4642ea3f3",
+   "title": "Lateral Recruitment of Chief Technology Officer (CTO), Chief Artificial Intelligence Officer (CAIO), Chief FinTech Officer (CFTO) and Chief Information Security Officer (CISO) on a Full-time Contract ",
+   "organization": "Reserve Bank of India",
+   "sector": "govt",
+   "location": null,
+   "giftCity": false,
+   "postedDate": "2027-01-01",
+   "lastDate": "2027-02-06",
+   "applyUrl": "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5275",
+   "companyWebsite": "https://opportunities.rbi.org.in",
+   "hrEmail": null,
+   "salary": null,
+   "experience": null,
+   "summary": null,
+   "sourceName": "RBI – Opportunities",
+   "sourceUrl": "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx",
+   "firstSeen": "2027-01-01"
+  },
   {
    "id": "4e5a1189eb4a1b21",
    "title": "Lateral Recruitment of Liaison Officers on Full-Time Contract Basis in Reserve Bank of India",
@@ -11,7 +30,7 @@
    "giftCity": false,
    "postedDate": "2027-01-01",
    "lastDate": "2027-01-15",
-   "applyUrl": "https://ibpsreg.ibps.in/rbiclodec26/",
+   "applyUrl": "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5273",
    "companyWebsite": "https://opportunities.rbi.org.in",
    "hrEmail": "documentsrbisb@rbi.org.in",
    "salary": null,
