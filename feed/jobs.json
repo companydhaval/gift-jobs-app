@@ -1,6 +1,6 @@
 {
- "updatedAt": "01 Jan 2027, 11:14 PM IST",
- "count": 35,
+ "updatedAt": "02 Jan 2027, 12:42 PM IST",
+ "count": 33,
  "jobs": [
   {
    "id": "9ccd51a4642ea3f3",
@@ -39,25 +39,6 @@
    "sourceName": "RBI – Opportunities",
    "sourceUrl": "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx",
    "firstSeen": "2027-01-01"
-  },
-  {
-   "id": "27b04c4673c8b6a8",
-   "title": "Edit Window for Candidates to Modify/ Rectify Application Form - Recruitment for the Post of Officers in Grade ‘A’ (Direct Recruit-DR) (On Probation-OP) (General) in Combined Seniority Group (CSG) Cad",
-   "organization": "Reserve Bank of India",
-   "sector": "govt",
-   "location": null,
-   "giftCity": false,
-   "postedDate": "2026-12-31",
-   "lastDate": "2027-01-01",
-   "applyUrl": "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5272",
-   "companyWebsite": "https://opportunities.rbi.org.in",
-   "hrEmail": null,
-   "salary": null,
-   "experience": null,
-   "summary": null,
-   "sourceName": "RBI – Opportunities",
-   "sourceUrl": "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx",
-   "firstSeen": "2026-12-31"
   },
   {
    "id": "d425b3056f133fba",
@@ -305,25 +286,6 @@
    "sourceName": "STPI – Careers",
    "sourceUrl": "https://www.stpi.in/careers",
    "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "d30d784d09206d1a",
-   "title": "Applications are invited for post ( Project Research Scientist- I, Non Medical) Deptt. of Obstetrics & Gynecology, AIIMS (project Code I-2041)",
-   "organization": "AIIMS New Delhi",
-   "sector": "govt",
-   "location": null,
-   "giftCity": false,
-   "postedDate": "2026-12-17",
-   "lastDate": "2027-01-01",
-   "applyUrl": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment?id=25445",
-   "companyWebsite": "https://www.aiims.edu",
-   "hrEmail": null,
-   "salary": null,
-   "experience": null,
-   "summary": null,
-   "sourceName": "AIIMS New Delhi – Recruitment",
-   "sourceUrl": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment",
-   "firstSeen": "2026-12-17"
   },
   {
    "id": "1f2036c892d06a80",
